@@ -1,4 +1,4 @@
-# Trekking Management Application V2 for MAD 2 project
+# Trekking Management Application V2
 
 A web application for managing trekking expeditions and bookings. Admins create and publish treks; staff manage bookings and on-ground operations; trekkers browse available treks, book spots, and track their trip history. The system supports three distinct roles — **admin**, **staff**, and **trekker** — all stored in a single unified User model.
 
